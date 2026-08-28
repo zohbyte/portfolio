@@ -99,7 +99,7 @@ const educationInfo = {
       schoolName: "University of Maine at Augusta",
       logo: require("./assets/images/uma.png"),
       subHeader:
-        "B.S. in Cybersecurity & Computer Information Systems — Honors",
+        "B.S. in Cybersecurity & Computer Information Systems",
       duration: "September 2022 - Present",
       desc: "Honors student recognized on the President's List and Dean's List while working in applied cybersecurity roles across the university.",
       descBullets: [
