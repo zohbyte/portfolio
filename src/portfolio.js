@@ -101,7 +101,7 @@ const educationInfo = {
       subHeader:
         "B.S. in Cybersecurity & Computer Information Systems",
       duration: "September 2022 - Present",
-      desc: "Honors student recognized on the President's List and Dean's List while working in applied cybersecurity roles across the university.",
+      desc: "High achieving student recognized on the President's List and Dean's List while working in applied cybersecurity roles across the university.",
       descBullets: [
         "President's List and Dean's List",
         "Taught undergraduate and graduate cybersecurity labs through the Maine Cyber Range",
