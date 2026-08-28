@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.d8696c66.css",
-    "main.js": "/static/js/main.8bac5e76.js",
+    "main.js": "/static/js/main.ccb7aa94.js",
     "static/media/zoey.png": "/static/media/zoey.2a9b2486518c797f6983.png",
     "static/media/cybermooselogo.png": "/static/media/cybermooselogo.942bd675d0d5de16980c.png",
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
@@ -15,10 +15,10 @@
     "static/media/roblox-icon.png": "/static/media/roblox-icon.1b3a3d1270739e67333c.png",
     "index.html": "/index.html",
     "main.d8696c66.css.map": "/static/css/main.d8696c66.css.map",
-    "main.8bac5e76.js.map": "/static/js/main.8bac5e76.js.map"
+    "main.ccb7aa94.js.map": "/static/js/main.ccb7aa94.js.map"
   },
   "entrypoints": [
     "static/css/main.d8696c66.css",
-    "static/js/main.8bac5e76.js"
+    "static/js/main.ccb7aa94.js"
   ]
 }
